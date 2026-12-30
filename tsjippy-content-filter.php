@@ -7,8 +7,8 @@ namespace TSJIPPY\CONTENTFILTER;
  * Description:          This plugin filters all content, excluding content with the public category, to be only available to logged-in users.
  * Version:              10.8.4
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/contentfilter/
  * Tested:               7.2
