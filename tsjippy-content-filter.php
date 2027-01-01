@@ -5,7 +5,7 @@ namespace TSJIPPY\CONTENTFILTER;
 /**
  * Plugin Name:          Tsjippy Content Filter
  * Description:          This plugin filters all content, excluding content with the public category, to be only available to logged-in users.
- * Version:              10.8.9
+ * Version:              10.9.0
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
